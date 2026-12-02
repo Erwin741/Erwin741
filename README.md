@@ -1,13 +1,13 @@
 <h1 align="center">Hola, soy Erwin 👋</h1>
 <p align="center">
-  Desarrollador Backend | CodeIgniter Lover | Automatización de procesos | Integraciones con WhatsApp
+  Desarrollador Backend | CodeIgniter |Laravel | Automatización de procesos | Integraciones con WhatsApp
 </p>
 
 ---
 
 ### 🧑‍💻 Sobre mí
 
-Soy desarrollador backend con experiencia en la creación de soluciones empresariales utilizando PHP (especialmente CodeIgniter 4). Me enfoco en construir sistemas sólidos, escalables y con alto grado de personalización.
+Soy desarrollador frontend/backend con experiencia en la creación de soluciones empresariales utilizando PHP (especialmente CodeIgniter 4). Me enfoco en construir sistemas sólidos, escalables y con alto grado de personalización.
 
 Me enfoco en automatizar procesos, frontend minimalistas y optimizar el flujo de trabajo de negocios utilizando plataformas web.
 
