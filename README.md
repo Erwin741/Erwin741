@@ -56,5 +56,4 @@ Me apasiona la tecnología, y los resultados a los que podemos llegar implement�
 
 ---
 
-
 _Gracias por visitar mi perfil. Si te interesa colaborar en algún proyecto, ¡escríbeme!_ 🚀
